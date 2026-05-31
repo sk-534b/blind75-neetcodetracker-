@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2d2d2d;
+    font-size: 28px;
+}
+
+.progress-section {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#progress-text {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+#bar-container {
+    background: #e0e0e0;
+    border-radius: 10px;
+    height: 24px;
+    overflow: hidden;
+}
+
+#bar {
+    background: #4CAF50;
+    height: 24px;
+    border-radius: 10px;
+    width: 0%;
+    transition: width 0.6s ease;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background: white;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.filters button:hover {
+    background: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+}
+
+.filters button.active {
+    background: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+}
+
+.problem-card {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    transition: background 0.2s;
+}
+
+.problem-card.solved {
+    background: #e8f5e9;
+    border-color: #a5d6a7;
+}
+
+.problem-name {
+    font-size: 15px;
+    font-weight: 500;
+    flex: 1;
+}
+
+.problem-category {
+    font-size: 13px;
+    color: #888;
+    flex: 1;
+    text-align: center;
+}
+
+.Easy   { color: #2e7d32; font-weight: bold; font-size: 13px; }
+.Medium { color: #e65100; font-weight: bold; font-size: 13px; }
+.Hard   { color: #b71c1c; font-weight: bold; font-size: 13px; }
+
+.problem-card button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    background: #4CAF50;
+    color: white;
+    transition: background 0.2s;
+}
+
+.problem-card button.unsolved {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.problem-card button:hover {
+    opacity: 0.85;
+}

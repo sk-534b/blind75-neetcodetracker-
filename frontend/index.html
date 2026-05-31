@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blind 75 Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Blind 75 Progress Tracker</h1>
+
+        <div class="progress-section">
+            <p id="progress-text">Loading...</p>
+            <div id="bar-container">
+                <div id="bar"></div>
+            </div>
+        </div>
+
+        <div class="filters">
+            <button onclick="filterCategory('All')" class="active">All</button>
+            <button onclick="filterCategory('Arrays & Hashing')">Arrays & Hashing</button>
+            <button onclick="filterCategory('Two Pointers')">Two Pointers</button>
+            <button onclick="filterCategory('Sliding Window')">Sliding Window</button>
+            <button onclick="filterCategory('Stack')">Stack</button>
+            <button onclick="filterCategory('Binary Search')">Binary Search</button>
+            <button onclick="filterCategory('Linked List')">Linked List</button>
+            <button onclick="filterCategory('Trees')">Trees</button>
+            <button onclick="filterCategory('Heap')">Heap</button>
+            <button onclick="filterCategory('Backtracking')">Backtracking</button>
+            <button onclick="filterCategory('Graphs')">Graphs</button>
+            <button onclick="filterCategory('Dynamic Programming')">Dynamic Programming</button>
+            <button onclick="filterCategory('Intervals')">Intervals</button>
+            <button onclick="filterCategory('Math & Geometry')">Math & Geometry</button>
+        </div>
+
+        <div id="problems-list"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
